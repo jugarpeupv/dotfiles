@@ -742,8 +742,8 @@ return {
 				mode = { "n" },
 				"<leader>gL",
 				function()
-          -- local cmd_run = ":Git log --left-right --date=format:'%d-%m-%Y %H:%M' --format='%m%h %ad %s (%an)' HEAD...upstream/main -20"
-          local cmd_run = ":DiffviewFileHistory --range=HEAD...upstream/main --no-merges"
+          local cmd_run = ":Git log --left-right --date=format:'%d-%m-%Y %H:%M' --format='%m%h %ad %s (%an)' HEAD...upstream/main -20"
+          -- local cmd_run = ":DiffviewFileHistory --range=HEAD...upstream/main --no-merges"
           -- local cmd_run = ":GV --left-right HEAD...upstream/main"
 					local keys = vim.api.nvim_replace_termcodes(cmd_run, true, false, true)
 					vim.api.nvim_feedkeys(keys, "c", true)

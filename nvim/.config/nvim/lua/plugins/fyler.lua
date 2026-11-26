@@ -1,7 +1,7 @@
 return {
 	{
 		"jugarpeupv/fyler.nvim",
-		-- dir = "~/projects/fyler.nvim/wt-fyler-main/",
+		dir = "~/projects/fyler.nvim/wt-fyler-main/",
     enabled = true,
 		lazy = false,
 		cmd = { "Fyler" },
@@ -141,6 +141,7 @@ return {
 						},
 						mappings = {
 							["J"] = function() end,
+              ["gG"] = "ToggleGitMode",
 							["gP"] = "PasteEntry",
 							["gX"] = "VisualCutEntries",
 							["gY"] = {

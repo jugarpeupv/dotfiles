@@ -1570,7 +1570,7 @@ vim.keymap.set("n", "<leader>TD", toggle_diffopt, { desc = "Toggle diffopt setti
 -- 	require("telescope").extensions.yaml_schema.yaml_schema({})
 -- end, opts)
 
-vim.keymap.set("n", "<leader>gm", ":Git rebase origin/", { noremap = true })
+vim.keymap.set("n", "<leader>gm", ":Git merge upstream/main", { noremap = true })
 
 vim.keymap.set("n", "<leader>gM", function()
 	local pickers = require("telescope.pickers")
@@ -1660,7 +1660,7 @@ vim.keymap.set("n", "<leader>df", function()
 end, { noremap = true, silent = true, desc = "Fill cmdline with DiffviewOpen command" })
 
 vim.keymap.set("n", "<leader>tP", function()
-	vim.cmd("e ~/work/Okode/ObsVault/RAM/tareas_personales.md")
+	vim.cmd("e ~/pCloud Drive/Julio/todo.md")
 end, opts)
 
 ---@diagnostic disable-next-line: unused-local

@@ -1,5 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "plugins": ["openrtk"],
   "agents": {},
   "compaction": {
     "auto": true
@@ -21,12 +22,13 @@
       },
       "codegraph": {
         "type": "local",
-        "disabled": true,
         "command": [
           "codegraph",
           "serve",
           "--mcp"
-        ]
+        ],
+        "disabled": false,
+        "codemode": false
       },
       "engram": {
         "type": "local",

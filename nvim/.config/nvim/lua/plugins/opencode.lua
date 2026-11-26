@@ -3,13 +3,13 @@ return {
 		-- "sudo-tee/opencode.nvim",
 		-- enabled = true,
 		"jugarpeupv/opencode.nvim",
-		-- dir = "~/projects/opencode.nvim/wt-main/",
+		dir = "~/projects/opencode.nvim/wt-main/",
 		config = function()
 			local nvim_icon = vim.fn.expand("~/.config/nvim/assets/nvim.png")
 			-- Default configuration with all available options
 			require("opencode").setup({
 				preferred_picker = "telescope",
-				program_status = { enabled = false, tmux = true },
+				program_status = { enabled = true, tmux = false },
 				preferred_completion = "blink",
 				default_global_keymaps = false,
 				default_mode = "build",
@@ -529,6 +529,24 @@ return {
 													table.insert(content, lines[j + 1])
 												end
 												local text = table.concat(content, "\n")
+
+												-- Prefer an open commit message buffer over the previous window
+												local current_tab = vim.api.nvim_get_current_tabpage()
+												local commit_win = nil
+												for _, win in ipairs(vim.api.nvim_list_wins()) do
+													local win_ft = vim.bo[vim.api.nvim_win_get_buf(win)].filetype
+													if win_ft == "gitcommit" then
+														commit_win = win
+														if vim.api.nvim_win_get_tabpage(win) == current_tab then
+															break
+														end
+													end
+												end
+
+												if commit_win and vim.fn.win_gotoid(commit_win) == 1 then
+													vim.api.nvim_paste(text, true, -1)
+													return
+												end
 
 												local current_win = vim.api.nvim_get_current_win()
 												local wins = vim.api.nvim_list_wins()

@@ -72,12 +72,12 @@ return {
           vim.cmd("e ~/.local/share/nvim/")
         end,
       },
-			-- {
-			-- 	"<leader>tp",
-			-- 	function()
-			-- 		vim.cmd("e ~/work/obsvault-okode/wt-main/RAM/tareas_pendientes.md")
-			-- 	end,
-			-- },
+			{
+				"<leader>tp",
+				function()
+					vim.cmd("e ~/work/obsvault-okode/wt-main/RAM/tareas_pendientes.md")
+				end,
+			},
       {
         "<C-s>",
         mode = "c",

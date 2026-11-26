@@ -148,7 +148,7 @@ return {
         -- vscode_markdown = { "markdown" },  -- or whatever you name it
         -- markdown_oxide = { "markdown" },  -- or whatever you name it
 				pyright = { "python" },
-				ruby_lsp = { "ruby" },
+				-- ruby_lsp = { "ruby" },
 				-- rust_analyzer = { "rust" },
 				somesass_ls = { "sass", "scss" },
 				tailwindcss = { "html", "javascript", "typescript", "vue", "svelte", "php", "heex", "tsx", "jsx" },

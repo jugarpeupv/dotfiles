@@ -8,6 +8,8 @@ tap "benswift/tap", trusted: true
 tap "gentleman-programming/tap", "https://github.com/Gentleman-Programming/homebrew-tap", trusted: true
 
 
+# Rust token killer
+brew "rtk"
 # psql
 brew "libpq"
 # Smtp swiss army knife
